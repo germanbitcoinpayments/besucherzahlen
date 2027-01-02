@@ -1,17 +1,17 @@
 {
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "ankaplatz": {
     "seit": "2026-04-20",
-    "besuche": 27542,
-    "google": 16042,
-    "direkt": 10381,
+    "besuche": 27602,
+    "google": 16081,
+    "direkt": 10402,
     "handy": 82
   },
   "liquixcore": {
     "seit": "2026-11-09",
-    "besuche": 13817,
-    "google": 537,
-    "direkt": 12812,
+    "besuche": 14023,
+    "google": 538,
+    "direkt": 13017,
     "handy": 16
   }
 }
